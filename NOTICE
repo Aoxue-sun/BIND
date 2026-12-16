@@ -1,0 +1,10 @@
+BIND resource v1.3.0. Copyright 2026 Aoxue Sun for BIND contributions. BIND code is Apache-2.0. Derived data and documentation are CC BY-SA 4.0. Original upstream materials retain their licenses. See LICENSE_REGISTER.csv.
+
+MMKB/MMKG, Liu et al., ESWC 2019, BSD-3-Clause. The candidate uses derived entity identifiers, query values and outcomes. Preserve third_party/licenses/MMKB_LICENSE.txt. Upstream source https://github.com/mniepert/mmkb
+DBpedia, extracted from Wikipedia, CC BY-SA 3.0 / GFDL. BIND uses the CC BY-SA option and distributes derived tables under CC BY-SA 4.0. https://www.dbpedia.org/
+Freebase, Google Freebase Data Dumps, CC BY. https://developers.google.com/freebase
+YAGO, Max Planck Institute for Informatics, CC BY 3.0. https://yago-knowledge.org/
+Wikidata, structured data, CC0 1.0. https://www.wikidata.org/wiki/Wikidata:Licensing
+OpenEA v2.0, Sun et al., PVLDB 2020, CC BY 4.0, dataset DOI 10.6084/m9.figshare.19258760.v3. BIND constructed queries and diagnostic outcomes for the D–W and EN–FR graph pairs. https://doi.org/10.6084/m9.figshare.19258760.v3
+Dr.MEA, copyright 2025 quanquan01, MIT. Derived outcomes are included. https://github.com/quanquan01/Dr.MEA
+MEAformer, copyright 2023 ZJUKG, MIT. The redistribution decision covers exactly ten Group A derived candidate snapshots, five seeds for each graph pair. They contain identifiers, pair and source labels, rank, direction and rounded scores. These derived tables are CC BY-SA 4.0. data/candidates also contains two C1 snapshots. This distribution excludes R02B candidate files, MEAformer embeddings, raw features and checkpoints. Preserve the MIT notices in third_party/licenses/. https://github.com/zjukg/MEAformer
