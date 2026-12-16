@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite BIND using the title, author and version recorded here."
+type: software
+title: "BIND: A Benchmark for Query Reliability under Incomplete and Ambiguous Entity Alignment in Knowledge Graphs"
+version: "1.3.0"
+authors:
+  - family-names: Sun
+    given-names: Aoxue
+    affiliation: "College of Information Science and Engineering, Northeastern University, Shenyang, China"
+    email: "1910680@stu.neu.edu.cn"
+    orcid: "https://orcid.org/0009-0003-9376-4017"
+license:
+  - Apache-2.0
+  - CC-BY-SA-4.0
+keywords: [entity alignment, knowledge graphs, query evaluation, reproducibility]
